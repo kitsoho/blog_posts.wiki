@@ -1,5 +1,5 @@
 # Table of Contents
-1. [Census Data](#example)
+1. [Census Data](#census-data)
 2. [Example2](#example2)
 3. [Third Example](#third-example)
 
